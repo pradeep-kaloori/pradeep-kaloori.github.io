@@ -28,6 +28,10 @@ test('navigation targets and profile links are present', () => {
     assert.match(html, new RegExp(`href="#${id}"`));
     assert.match(html, new RegExp(`id="${id}"`));
   }
+  for (const id of ['about', 'expertise', 'experience', 'work', 'contact']) {
+    assert.match(html, new RegExp(`href="#${id}"`));
+    assert.match(html, new RegExp(`id="${id}"`));
+  }
   assert.ok(html.includes('https://github.com/pradeep-kaloori'));
   assert.ok(html.includes('https://www.linkedin.com/in/pradeep-k-2146a7159/'));
 });

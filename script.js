@@ -3,7 +3,7 @@ if (year) year.textContent = new Date().getFullYear();
 
 const hasWindow = typeof window !== 'undefined';
 const prefersReducedMotion = hasWindow && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const revealItems = document.querySelectorAll('.section-label, .about-content, .section-heading, .expertise-card, .work-row, .contact-inner > div');
+const revealItems = document.querySelectorAll('.section-label, .about-content, .section-heading, .expertise-card, .timeline-item, .workflow, .work-row, .contact-inner > div');
 
 if (!prefersReducedMotion && hasWindow && 'IntersectionObserver' in window) {
   revealItems.forEach((item) => item.classList.add('reveal'));

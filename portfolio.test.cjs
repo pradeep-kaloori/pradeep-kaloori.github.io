@@ -9,7 +9,7 @@ const read = (file) => fs.readFileSync(path.join(__dirname, file), 'utf8');
 test('footer displays the current year', () => {
   const year = { textContent: '' };
   vm.runInNewContext(read('script.js'), {
-    document: { querySelector: () => year },
+    document: { querySelector: () => year, querySelectorAll: () => [] },
     Date,
   });
   assert.equal(year.textContent, new Date().getFullYear());
@@ -17,7 +17,7 @@ test('footer displays the current year', () => {
 
 test('footer script tolerates a missing year element', () => {
   assert.doesNotThrow(() => vm.runInNewContext(read('script.js'), {
-    document: { querySelector: () => null },
+    document: { querySelector: () => null, querySelectorAll: () => [] },
     Date,
   }));
 });

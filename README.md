@@ -58,6 +58,9 @@ Expected result: all three tests pass with no failures. The tests cover the dyna
 
 ### 4. Complete the browser checklist
 
+- Open the floating portfolio assistant and verify suggested and typed questions return relevant answers.
+- Confirm GitHub and LinkedIn links shown by the assistant open in a new tab.
+- Close the assistant with its close button and the Escape key.
 - Confirm the hero, About, Expertise, Selected Work, and Contact sections load.
 - Scroll from top to bottom and verify sections and cards reveal smoothly.
 - Confirm the cloud orbits rotate, the operations card floats, and the status indicator pulses.
@@ -113,3 +116,7 @@ Publishing is ready when all tests pass, `git diff --check` reports no errors, a
 ## Publish
 
 Deploy the contents of this folder to any static hosting provider, such as GitHub Pages, Netlify, or Cloudflare Pages. No server-side configuration or environment variables are required. Preview changes in a staging environment before publishing them to production.
+
+## Portfolio Assistant
+
+The floating assistant is a client-side portfolio guide. It matches visitor questions against curated answers about Pradeep's experience, cloud capabilities, AIOps work, projects, and contact options. Messages are never stored or transmitted, and no API key is required. It intentionally does not impersonate Pradeep or make claims beyond the portfolio content.
